@@ -1,0 +1,18 @@
+
+github:
+  username: Sulavo
+  repository: selenium_with_python_CICD
+  visibility: public
+  default_branch: main
+
+project:
+  name: Selenium Python Automation
+  description: Selenium automation framework using Python
+
+git:
+  auto_commit: true
+  commit_message: "Update Selenium automation project"
+
+workflow:
+  run_tests: true
+  python_version: "3.12"
